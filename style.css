@@ -1,0 +1,536 @@
+
+/* CONFIGURAÇÃO GERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    height: 100%;
+}
+
+/* MENU SUPERIOR - MOBILE FIRST */
+.menu {
+    position: relative;
+    width: 100%;
+    min-height: 70px;
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background-color: #ffffff;
+    z-index: 100;
+}
+
+/* IMAGEM DO PROJETO */
+.menu-logo {
+    display: block;
+    max-width: 130px;
+    max-height: 40px;
+    height: auto;
+ 
+}
+
+/* LINKS - ESCONDIDOS NO MOBILE */
+.menu-links {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+
+    padding: 20px;
+    background-color: #ffffff;
+
+    flex-direction: column;
+    gap: 20px;
+
+    box-shadow: 0 4px 8px #00000020;
+    z-index: 101;
+}
+
+/* LINKS QUANDO O MENU ESTIVER ABERTO */
+.menu-links.ativo {
+    display: flex;
+}
+
+/* ESTILO DOS LINKS */
+.menu-links a {
+    color: #222222;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.menu-links a:hover {
+    color: #e85d24;
+}
+
+/* BOTÃO - ESCONDIDO NO MOBILE */
+.menu-botao {
+    display: none;
+}
+
+.menu-botao a {
+    display: inline-block;
+    padding: 12px 24px;
+
+    background-color: #e85d24;
+    color: #ffffff;
+
+    text-decoration: none;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+/* ÍCONE MOBILE */
+.menu-mobile {
+    display: block;
+    width: 28px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.menu-mobile span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    margin: 5px 0;
+
+    background-color: #222222;
+    border-radius: 3px;
+}
+
+/* DESKTOP */
+@media (min-width: 600px) {
+
+    .menu {
+        min-height: 80px;
+        padding: 15px 5%;
+        gap: 30px;
+    }
+
+    .menu-logo img {
+        max-width: 160px;
+        max-height: 50px;
+    }
+
+    /* LINKS VISÍVEIS NA HORIZONTAL */
+    .menu-links,
+    .menu-links.ativo {
+        position: static;
+        display: flex;
+
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+
+        width: auto;
+        padding: 0;
+
+        box-shadow: none;
+    }
+
+    /* BOTÃO VISÍVEL NO DESKTOP */
+    .menu-botao {
+        display: block;
+    }
+
+    /* ÍCONE ESCONDIDO NO DESKTOP */
+    .menu-mobile {
+        display: none;
+    }
+}
+.banner{
+    height: 30%;
+    width: 100%;
+    background-image: url(imgs/banner1-mobile.png);
+    background-size: cover ;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-left: 7pt;
+}
+h1{
+    
+    font-size: 20pt;
+}
+#parag{
+    
+    color: #7a361a;
+    font-size: 10pt;
+    padding-top: 10pt;
+   
+}
+#subtitle{
+     flex-wrap: wrap;
+    width: 65vw;
+    font-size: 10pt;
+    color: rgb(78, 77, 77);
+}
+#b{
+    background-color: #944625;
+    color: white;
+    border-radius: 15px;
+    border: 0px;
+    font-size: 10pt;
+    height: 25pt;
+    width:80pt;
+    margin-bottom: 12pt;
+}
+#p{
+    font-size: 15pt;
+   padding-left: 7pt;
+}
+#titulopro{
+    display: flex;
+}
+#vert{
+    color: #ac6830;
+    padding-left:50pt ;
+    font-size: 10pt;
+    padding-top: 6pt;
+    margin-top: 20pt;
+}
+img{
+    height: 110pt;
+    width: 130pt;
+    border-radius: 11px;
+    padding-left: 7pt;
+}
+.maioral{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.imagem1{
+    width: 50%;
+    font-size: 10pt;
+    text-align: center;
+}
+#cont{
+    height: 40%;
+    width: 100%;
+    background-image: url(imgs/banner2-mobile.png);
+    background-size: cover ;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-left: 7pt;
+    text-align: right;
+
+}
+#testb{
+    font-size: 12pt;
+}
+#text{
+    font-size: 11pt;
+    padding-bottom: 20pt;
+   margin-bottom: 10pt;
+       text-align: left;
+    margin-left:133pt ;
+    color: rgb(100, 96, 96);
+}
+#laranja{
+    color: #ac6830;
+    font-size: 10pt;
+    margin-right: 75.5px;
+    padding-top: 20pt;
+    font-family: monospace;
+}
+h2{
+    text-align: left;
+    margin-left: 133pt;
+    font-size: 20pt;
+    
+}
+#b4{
+    background: #ac6830;
+    border-radius: 15pt;
+    height: 25pt;
+    border: none;
+    color: white;
+    text-align: center;
+    width: 45%;
+    margin-right: 30pt;
+    margin-bottom: 20pt;
+    
+}
+#fique{
+    font-size: 15pt;
+    margin-left: 9pt;
+  
+}
+#p9{
+    font-size: 10pt;
+     margin-left: 9pt;
+     color: rgb(94, 94, 94);
+   padding-bottom: 5pt;
+   padding: 0;
+}
+label,input{
+    margin-left: 9pt;
+    display: grid;
+    gap: 5pt;
+    padding: 5pt;
+    border: none;
+    color: rgb(71, 71, 71);
+}
+#button5{
+    background: #ac6830;
+    color: white;
+    width: 40%;
+    border: none;
+    height: 20pt;
+    align-items: right;
+    height: 30pt;
+    border-radius: 5pt;
+}
+#oi{
+    display: flex;
+}
+#sub{
+    
+    background: #222222;
+    color: white;
+}
+hr{
+    border: none;
+    background: rgb(105, 104, 104);
+    width: 92%;
+    height: 2px;
+}
+#umm{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: darkgray;
+}
+#doiss{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: darkgray;
+}
+h4{
+    font-size: 20pt;
+    padding-top: 9pt;
+    margin-left: 20pt;
+}
+#pa{
+
+    color: darkgrey;
+    margin-left: 20pt;
+}
+#dois{
+    display: flex;
+    gap:30px ;
+    margin-left:25pt;
+    color: darkgrey;
+}
+#um h3{
+    margin-bottom: 0 !important;
+}
+
+#um p{
+    margin-top: 2px !important;
+}
+#um h4{
+    margin-bottom: 0 !important;
+}
+
+#um p{
+    margin-top: 2px !important;
+}
+
+
+@media (min-width: 1024px) {
+    .maioral{
+        flex-wrap: nowrap;
+    }
+    .banner{
+        height: 80vh;
+        background-image: url(imgs/banner1-desktop.png);
+        justify-content: center !important;
+
+    }
+    h1{
+        font-size: 45pt;
+        padding-left: 30pt;
+        padding-top: -1;
+        margin-top: 0%;
+        padding-bottom: 0%;
+        margin-bottom: 0%;
+        justify-content: center !important;
+
+    }
+    #parag{
+        padding-top: 40pt;
+        padding-bottom:-10;
+        padding-left: 30pt;
+        font-size: 12pt;
+        margin-bottom: 0%;
+        padding-top: 80pt;
+
+    }
+    #subtitle{
+        font-size: 15pt;
+        padding-left: 30pt;
+        flex-wrap: wrap; 
+        width: 40vw;
+        padding-top: 0%;
+        margin-top: 0%;
+        justify-content: center !important;
+
+    }
+    #b{
+        font-size: 15pt;
+
+        width: 15vw;
+        margin-left: 30pt;
+        text-align: center;
+        justify-content: center !important;
+
+    }
+    #vert{
+        margin-left: 300pt;
+        display: flex;
+        padding-left: 750pt;
+        flex-wrap: nowrap;
+    }
+    #cont{
+        background-image: url(imgs/banner2-desktop.png);
+    }
+    #text{
+        font-size: 15pt;
+        padding-bottom: 20pt;
+        margin-bottom: 10pt;
+        margin-left:500pt ;
+    }
+    h2{
+        font-size: 25pt;
+        margin-left:500pt ;
+    }
+    #laranja{
+        margin-right: 485pt;
+        font-size: 14pt;
+    }
+    #b4{
+        width: 30%;
+        height: 40pt;
+        border-radius: 30pt;
+        margin-right: 200pt;
+        font-size: 13pt;
+    }
+    #setordois{
+        display: flex;
+        margin-left: 50pt;
+        gap: 400pt;
+    }
+    #naosei{
+        display: grid;
+        gap: 5px;
+        padding-left: 20px;
+        margin-top: 20px;
+
+    }
+    #p{
+        padding: 0px;
+        margin: 0px;
+        gap: 0px;
+        font-size: 17pt;
+
+    }
+    #eu{
+        padding: 0px;
+        margin: 0px;
+        gap: 0px;
+        font-size: 12pt;
+    }
+    .maioral{
+        margin-top: 50pt;
+    }
+    #helo{
+        margin-left: 300pt;
+    }
+
+    form{        
+        display: flex;
+    }
+    #setorum{
+        display: flex;
+        width: 100%;
+        overflow-x: hidden;
+        gap: 30%;
+     }
+    #dois{
+        display: grid;
+        margin: 0%;
+        padding: 20PX;
+        gap: 0%;
+
+    }
+
+    #dois p{
+        margin: 0;
+    }
+    h4{
+        font-size: 35pt;
+        margin-top: 20px;
+        margin-bottom: 0%;
+        padding-bottom: 0%;
+    }
+    #um{
+        display: FLEX;
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 20%;
+  
+    }
+
+    #sasa{
+         gap: 20%;
+    }
+    #pa{
+        font-size: 15pt;
+        margin-top: 0px;
+        padding: 0%;
+    }
+    #o{
+        gap: 80%;
+        display: flex;
+    }
+    #tres{
+        color: gray;
+        gap: 10px;
+        padding: 3%;
+    }
+    #tres{
+        display: block;
+        gap: 10px;
+    }
+    #pa{
+        display: block;
+    }
+    #a{
+        color: white;
+    }
+    #doiss{
+        margin-left: 450pt;
+    }
+    #button5{
+        width: 110pt;
+    }
+
+}
+@media(max-width: 852px){
+    #eu{
+        display: none;
+    }
+    
+    
+}
